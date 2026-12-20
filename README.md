@@ -66,3 +66,8 @@ More creator tools and full AI-agent skills live at https://github.com/arghhub66
 ## License
 
 MIT. Copyright (c) 2026 ARGH.
+
+## Glama
+
+[![arghhub666/creator-tools-mcp MCP server](https://glama.ai/mcp/servers/@arghhub666/creator-tools-mcp/badge)](https://glama.ai/mcp/servers/@arghhub666/creator-tools-mcp)
+
