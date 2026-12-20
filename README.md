@@ -1,5 +1,9 @@
 # Creator Tools MCP
 
+[![CI](https://github.com/arghhub666/creator-tools-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/creator-tools-mcp/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/creator-tools-mcp)](https://pypi.org/project/creator-tools-mcp/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 mcp-name: io.github.arghhub666/creator-tools
 
 A small [Model Context Protocol](https://modelcontextprotocol.io) server with practical utilities for content creators and the AI agents that help them. Pure Python standard library, no dependencies, runs over stdio.
@@ -66,8 +70,3 @@ More creator tools and full AI-agent skills live at https://github.com/arghhub66
 ## License
 
 MIT. Copyright (c) 2026 ARGH.
-
-## Glama
-
-[![arghhub666/creator-tools-mcp MCP server](https://glama.ai/mcp/servers/@arghhub666/creator-tools-mcp/badge)](https://glama.ai/mcp/servers/@arghhub666/creator-tools-mcp)
-
