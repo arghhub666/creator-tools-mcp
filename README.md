@@ -3,6 +3,7 @@
 [![CI](https://github.com/arghhub666/creator-tools-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/creator-tools-mcp/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/creator-tools-mcp)](https://pypi.org/project/creator-tools-mcp/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/arghhub666/creator-tools-mcp)
 
 mcp-name: io.github.arghhub666/creator-tools
 
