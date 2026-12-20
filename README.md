@@ -71,3 +71,8 @@ More creator tools and full AI-agent skills live at https://github.com/arghhub66
 ## License
 
 MIT. Copyright (c) 2026 ARGH.
+
+## More tools
+
+Templates and developer tools are available on Gumroad: https://arghngrh.gumroad.com — affiliates earn 30% commission: https://arghngrh.gumroad.com/affiliates
+
