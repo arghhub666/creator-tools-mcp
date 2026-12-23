@@ -4,6 +4,7 @@
 [![PyPI](https://img.shields.io/pypi/v/creator-tools-mcp)](https://pypi.org/project/creator-tools-mcp/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/arghhub666/creator-tools-mcp)
+[![Creator Tools MCP server](https://mcprush.com/badge/creator-tools-mcp/card.svg)](https://mcprush.com/to/creator-tools-mcp?ref=badge)
 
 mcp-name: io.github.arghhub666/creator-tools
 
@@ -71,8 +72,3 @@ More creator tools and full AI-agent skills live at https://github.com/arghhub66
 ## License
 
 MIT. Copyright (c) 2026 ARGH.
-
-## More tools
-
-Templates and developer tools are available on Gumroad: https://arghngrh.gumroad.com — affiliates earn 30% commission: https://arghngrh.gumroad.com/affiliates
-
