@@ -4,7 +4,7 @@
 [![PyPI](https://img.shields.io/pypi/v/creator-tools-mcp)](https://pypi.org/project/creator-tools-mcp/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/arghhub666/creator-tools-mcp)
-[![Creator Tools MCP server](https://mcprush.com/badge/creator-tools-mcp/card.svg)](https://mcprush.com/to/creator-tools-mcp?ref=badge)
+[![Creator Tools MCP on mcprush](https://mcprush.com/badge/creator-tools-mcp/score.svg)](https://mcprush.com/to/creator-tools-mcp?ref=badge)
 
 mcp-name: io.github.arghhub666/creator-tools
 
