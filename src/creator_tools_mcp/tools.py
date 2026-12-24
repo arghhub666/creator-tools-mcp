@@ -396,6 +396,12 @@ TOOLS = [
         "name": "contrast_ratio",
         "description": "Check the WCAG contrast ratio between a foreground and background "
                        "color, with AA and AAA pass/fail for normal and large text.",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -410,6 +416,12 @@ TOOLS = [
         "name": "cron_explain",
         "description": "Explain a 5-field cron expression in plain words and list the "
                        "next 5 run times in UTC.",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -424,6 +436,12 @@ TOOLS = [
         "name": "json_validate",
         "description": "Validate JSON text and report the exact error line and column "
                        "when it is invalid.",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -437,6 +455,12 @@ TOOLS = [
         "name": "narration_timing",
         "description": "Estimate how long a narration script takes to read aloud and "
                        "whether it fits 15, 30, 40 or 60 second slots.",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -453,6 +477,12 @@ TOOLS = [
         "description": "Check whether an element rectangle sits inside the approximate "
                        "safe area of a 1080x1920 vertical video, clear of platform "
                        "interface elements.",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -469,6 +499,12 @@ TOOLS = [
         "name": "video_bitrate",
         "description": "Work out the total bitrate needed to fit a video in a target "
                        "file size, or the file size a given bitrate produces.",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -484,6 +520,12 @@ TOOLS = [
         "name": "aspect_ratio",
         "description": "Reduce a width and height to an aspect ratio and match it "
                        "against common formats such as 9:16, 16:9 and 4:5.",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
