@@ -51,7 +51,7 @@ def main():
         })
         result = response["result"]
         assert result["protocolVersion"] == "2025-03-26", result
-        assert result["serverInfo"] == {"name": "creator-tools", "version": "1.0.0"}
+        assert result["serverInfo"] == {"name": "creator-tools", "version": "1.0.1"}
         assert "tools" in result["capabilities"]
         send({"jsonrpc": "2.0", "method": "notifications/initialized"})
         print("ok initialize")
