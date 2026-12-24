@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/arghhub666/creator-tools-mcp)
 [![Creator Tools MCP on mcprush](https://mcprush.com/badge/creator-tools-mcp/score.svg)](https://mcprush.com/to/creator-tools-mcp?ref=badge)
+[![M8ven Score](https://m8ven.ai/badge/mcp/arghhub666-creator-tools-mcp-xn4wj9?v=5c27f233b70427dbc460a055844be636)](https://m8ven.ai/mcp/arghhub666-creator-tools-mcp-xn4wj9?s=readme)
 
 mcp-name: io.github.arghhub666/creator-tools
 
