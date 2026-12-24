@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "creator-tools-mcp"
-version = "1.0.0"
+version = "1.0.1"
 description = "MCP server with practical creator utilities: contrast, cron, JSON, narration timing, safe zones, bitrate, aspect ratio."
 readme = "README.md"
 license = { text = "MIT" }
